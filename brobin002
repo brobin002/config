@@ -1,9 +1,9 @@
 {
   "domains": [
     "https://api.sandvpn.com",
+    "https://sync.qrclass.com",
     "https://api.sandvpn.online",
-    "https://api.sandprivacy.com",
-    "https://sync.qrclass.com"
+    "https://api.sandprivacy.com"
   ],
   "website_urls": [
     "https://sandvpn.com",
@@ -11,6 +11,6 @@
     "https://sandprivacy.com"
   ],
   "priority": ["direct", "backup", "clean_mirror"],
-  "timestamp": 1733702400,
-  "version": "2.0"
+  "timestamp": 1796709410,
+  "version": "2.1"
 }
