@@ -10,7 +10,17 @@
     "https://sandvpn.online",
     "https://sandprivacy.com"
   ],
-  "priority": ["direct", "backup", "clean_mirror"],
-  "timestamp": 1796709410,
-  "version": "2.1"
+  "priority": [
+    "direct",
+    "backup",
+    "clean_mirror"
+  ],
+  "timestamp": 1796718983,
+  "version": "2.2",
+  "signed": {
+    "alg": "ed25519",
+    "kid": "k1",
+    "payload": "eyJkb21haW5zIjpbImh0dHBzOi8vYXBpLnNhbmR2cG4uY29tIiwiaHR0cHM6Ly9zeW5jLnFyY2xhc3MuY29tIiwiaHR0cHM6Ly9hcGkuc2FuZHZwbi5vbmxpbmUiLCJodHRwczovL2FwaS5zYW5kcHJpdmFjeS5jb20iXSwiZXhwaXJlcyI6MTgyODI1NDk4MywiaXNzdWVkIjoxNzk2NzE4OTgzLCJvcmRlciI6eyJCWSI6WyJodHRwczovL3N5bmMucXJjbGFzcy5jb20iLCJodHRwczovL2FwaS5zYW5kdnBuLmNvbSIsImh0dHBzOi8vYXBpLnNhbmR2cG4ub25saW5lIiwiaHR0cHM6Ly9hcGkuc2FuZHByaXZhY3kuY29tIl0sIlJVIjpbImh0dHBzOi8vc3luYy5xcmNsYXNzLmNvbSIsImh0dHBzOi8vYXBpLnNhbmR2cG4uY29tIiwiaHR0cHM6Ly9hcGkuc2FuZHZwbi5vbmxpbmUiLCJodHRwczovL2FwaS5zYW5kcHJpdmFjeS5jb20iXX0sInNlcSI6MTc5NjcxODk4MywidiI6MSwid2Vic2l0ZV91cmxzIjpbImh0dHBzOi8vc2FuZHZwbi5jb20iLCJodHRwczovL3NhbmR2cG4ub25saW5lIiwiaHR0cHM6Ly9zYW5kcHJpdmFjeS5jb20iXX0=",
+    "sig": "OO+5v2/V1hkEY8DRMMsy8YUbdq/C6mnN35Ee8BNM55ReDVE3btJNmcXTxJQY545ysl4piJWuZXkr4FbKC5HpCg=="
+  }
 }
